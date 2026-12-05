@@ -111,29 +111,47 @@ goal: Build impactful software and become a great developer.
 
 ---
 
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
 
-## 📈 Contribution Activity
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya-chahar&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=aditya-chahar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=aditya-chahar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=aditya-chahar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-<!-- ===================== GITHUB TROPHIES ===================== -->
+<!-- ================= CONTRIBUTION GRAPH ================= -->
 
-## 🏆 GitHub Trophies
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=aditya-chahar&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies" />
+<img src="https://ghchart.rshah.org/8B5CF6/aditya-chahar" alt="Aditya's GitHub Contribution Graph" width="95%" />
 
 </div>
 
 ---
+
+<!-- ================= TROPHIES ================= -->
+
+<h2 align="center">🏆 GitHub Achievements</h2>
+
+<p align="center">
+  <a href="https://github.com/aditya-chahar">
+    <img src="https://img.shields.io/badge/Explore-GitHub%20Achievements-8B5CF6?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
 
 <!-- ===================== FEATURED PROJECTS ===================== -->
 
