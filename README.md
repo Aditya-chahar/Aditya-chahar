@@ -93,24 +93,6 @@ goal: Build impactful software and become a great developer.
 
 ---
 
-<!-- ===================== GITHUB ANALYTICS ===================== -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aditya-chahar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-chahar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<br/>
-
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=aditya-chahar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
@@ -130,17 +112,33 @@ goal: Build impactful software and become a great developer.
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
 
-<h2 align="center">📈 Contribution Activity</h2>
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 
-<div align="center">
+<h2 align="center">🐍 Contribution Activity</h2>
 
-<img src="https://ghchart.rshah.org/8B5CF6/aditya-chahar" alt="Aditya's GitHub Contribution Graph" width="95%" />
+<p align="center">
+  Watch my contributions get eaten by the snake!
+</p>
 
-</div>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
 
----
 
 <!-- ================= TROPHIES ================= -->
 
