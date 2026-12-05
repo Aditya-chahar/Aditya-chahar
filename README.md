@@ -1,35 +1,35 @@
 
-<!-- ====================================================== -->
-<!--              ADITYA CHAHAR | PROFILE README             -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+<!--             ADITYA CHAHAR | GITHUB PROFILE             -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+# 👋 Hey, I'm Aditya Chahar
 
-<h1>Hey 👋, I'm Aditya Chahar</h1>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=750&height=55&lines=Aspiring+Software+Developer;AI%2FML+Enthusiast;DSA+%26+Problem+Solving+Lover;Building+Ideas+Into+Reality" alt="Animated Introduction" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=750&height=55&lines=Aspiring+Software+Developer;AI%2FML+Enthusiast;DSA+%26+Problem+Solving+Lover;Building+Ideas+Into+Reality" alt="Animated Introduction"/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=aditya-chahar&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=aditya-chahar&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/aditya-chahar?label=Followers&style=for-the-badge&color=8B5CF6&logo=github"/>
 </p>
 
 <a href="https://github.com/aditya-chahar">
-  <img src="https://img.shields.io/badge/GitHub-Aditya--Chahar-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-Aditya--Chahar-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/aditya-chahar-b93551328/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:adityachahar48@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://instagram.com/adityachahar18">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
 
 ---
-
-<!-- ABOUT ME -->
 
 ## 💫 About Me
 
@@ -40,23 +40,20 @@
 - 🔭 Working on LeetCode and Striver's A2Z DSA Sheet.
 - 🤖 Built an AI-powered Resume Screener.
 - 👗 Developed a Deep Learning-based Fashion Recommendation System.
-- 🎯 Interested in building practical, impactful software.
+- 🎯 Interested in building practical and impactful software.
+- 📫 Email: **adityachahar48@gmail.com**
 
 ---
-
-<!-- TERMINAL ANIMATION -->
 
 ## 💻 Developer Terminal
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=16&duration=2500&pause=700&color=22D3EE&background=17132900&center=true&vCenter=true&width=650&height=140&multiline=true&repeat=true&lines=aditya%40github%3A~%24+whoami;Aditya+Chahar;aditya%40github%3A~%24+cat+interests.txt;DSA+%7C+Java+%7C+AI%2FML;aditya%40github%3A~%24+echo+%22Keep+Building%22;Keep+Learning.+Keep+Building.+%F0%9F%9A%80" alt="Animated Developer Terminal"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=17&duration=2500&pause=700&color=22D3EE&center=true&vCenter=true&width=650&height=120&lines=aditya%40github%3A~%24+whoami;Aditya+Chahar;aditya%40github%3A~%24+cat+interests.txt;DSA+%7C+Java+%7C+AI%2FML;aditya%40github%3A~%24+echo+%22Keep+Building%22;Keep+Learning.+Keep+Building.+%F0%9F%9A%80" alt="Developer Terminal"/>
 
 </div>
 
 ---
-
-<!-- TECH STACK -->
 
 ## 🛠️ Languages & Technologies
 
@@ -64,170 +61,162 @@
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript&theme=dark"/>
 
 **Web Development & Database**
 
-<img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark"/>
 
 **AI / ML & Data Science**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,aws,vscode,matlab&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,aws,vscode,matlab&theme=dark"/>
 
 </div>
 
 ---
-
-<!-- GITHUB ANALYTICS -->
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aditya-chahar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-chahar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+<img src="https://streak-stats.demolab.com?user=aditya-chahar&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=aditya-chahar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditya-chahar&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aditya-chahar&theme=tokyonight" width="49%" alt="Repositories Per Language"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aditya-chahar&theme=tokyonight" width="49%" alt="Most Commit Languages"/>
 
 </div>
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
-
 ## 🐍 Contribution Activity
 
 <div align="center">
 
-<p>Watch my contributions get eaten by the snake!</p>
+*Watch my contributions get eaten by the snake!*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/aditya-chahar/aditya-chahar/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
 </picture>
 
 </div>
 
 ---
 
-<!-- LEETCODE DASHBOARD -->
-
 ## 🧩 LeetCode Statistics
 
 <div align="center">
 
 <a href="https://leetcode.com/u/sa43xjwuhy/">
-  <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo_2&colors=171329,211B3C,E9D5FF,C4B5FD,8B5CF6,A78BFA,22D3EE,F0ABFC&border=0&radius=15" alt="LeetCode Statistics" width="500"/>
+  <img src="https://leetcard.jacoblin.cool/sa43xjwuhy?theme=dark&font=Baloo_2&colors=171329,211B3C,E9D5FF,C4B5FD,8B5CF6,A78BFA,22D3EE,F0ABFC&border=0&radius=15" width="500" alt="LeetCode Statistics"/>
 </a>
 
 <br/><br/>
 
 <a href="https://leetcode.com/u/sa43xjwuhy/">
-  <img src="https://img.shields.io/badge/LeetCode-View_My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/LeetCode-View_My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
 
 ---
 
-<!-- FEATURED PROJECTS -->
-
 ## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/aditya-chahar">
-  <img src="https://img.shields.io/badge/Explore_All_Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/aditya-chahar?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ### 🤖 AI Resume Screener
 
-An AI-powered resume screening application designed to analyze resumes and automate recruitment-related tasks.
+An AI-powered resume screening application designed to analyze candidate resumes and automate recruitment-related tasks.
 
-**Technologies:** Python | AI/ML | NLP
+**Focus:** Artificial Intelligence | NLP | Resume Analysis | Automation
 
 ### 👗 Fashion Recommendation System
 
 A deep-learning-based system focused on body-shape classification and personalized clothing recommendations.
 
-**Technologies:** Python | Deep Learning | Computer Vision | TensorFlow
+**Focus:** Deep Learning | Computer Vision | EfficientNet | Fashion Recommendation
 
 ---
-
-<!-- PROFILE INSIGHTS -->
 
 ## 📌 More GitHub Insights
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aditya-chahar&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aditya-chahar&theme=tokyonight" width="49%" alt="GitHub Statistics"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aditya-chahar&theme=tokyonight&utcOffset=5.5" width="49%" alt="Productive Time"/>
 
 </div>
 
 ---
-
-<!-- CERTIFICATIONS -->
 
 ## 🎓 Certifications & Achievements
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Certifications-Continuous_Learning-8B5CF6?style=for-the-badge&logo=google-scholar&logoColor=white" />
+<img src="https://img.shields.io/badge/Always-Learning-8B5CF6?style=for-the-badge&logo=google-scholar&logoColor=white"/>
 
 </div>
 
 ### 📜 Certifications
 
-<!-- Add your real certificates here. Example:
+<!-- Add your actual certificates here -->
 
-- [Course / Certification Name](CERTIFICATE_LINK) — Issuing Organization
-- [Course / Certification Name](CERTIFICATE_LINK) — Issuing Organization
+- Add your Java certification here.
+- Add your AI/ML certification here.
+- Add your other verified certificates here.
 
--->
+### 🏆 Achievements
 
-*Certification details will be added as I complete more courses and programs.*
-
-### 🏅 Achievements
-
-- Built an AI-powered Resume Screener.
-- Developed a Deep Learning-based Fashion Recommendation System.
-- Consistently practicing Data Structures and Algorithms.
-- Working through Striver's A2Z DSA Sheet.
+- Developed an AI-powered Resume Screener.
+- Built a Deep Learning-based Fashion Recommendation System.
+- Practicing Data Structures and Algorithms using Striver's A2Z Sheet.
+- Continuously improving problem-solving and development skills.
 
 ---
 
-<!-- CONNECT -->
-
-## 🤝 Let's Connect
+## 🤝 Let's Connect!
 
 <div align="center">
 
-I'm always open to learning, collaborating and connecting with fellow developers!
+I'm always excited to connect with developers, explore new technologies and collaborate on interesting projects.
 
-<a href="mailto:adityachahar48@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 <a href="https://github.com/aditya-chahar">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/aditya-chahar-b93551328/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:adityachahar48@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 <a href="https://instagram.com/adityachahar18">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 
 <br/><br/>
 
-### 💜 Thanks for visiting my profile!
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=35&lines=Keep+Learning.;Keep+Building.;Keep+Growing.+%F0%9F%9A%80" alt="Footer Message"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&height=35&lines=Keep+Learning.;Keep+Building.;Keep+Growing.+%F0%9F%9A%80" alt="Footer Animation"/>
+### 💜 Thanks for visiting my profile!
 
 </div>
