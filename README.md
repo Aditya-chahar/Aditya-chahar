@@ -133,17 +133,6 @@ goal: Build impactful software and become a great developer.
 
 ---
 
-<!-- ================= TROPHIES ================= -->
-
-<h2 align="center">🏆 GitHub Achievements</h2>
-
-<p align="center">
-  <a href="https://github.com/aditya-chahar">
-    <img src="https://img.shields.io/badge/Explore-GitHub%20Achievements-8B5CF6?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-
 
 <!-- ===================== PROFILE SUMMARY ===================== -->
 
