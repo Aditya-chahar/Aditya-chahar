@@ -21,8 +21,6 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=aditya-chahar&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
-
 </div>
 
 ---
